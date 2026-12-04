@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Ask a question or find an issue to work on
+    url: https://discord.gg/VU8RUByEeG
+    about: Join the PulseEngine Discord. The commission board there lists the open issues you can claim.

@@ -1,0 +1,21 @@
+name: Idea
+description: Suggest a feature or a change.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: Read the project plan in `docs/project-plan.md` first. Ideas outside its scope can still go here. We label them for a later version.
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What do you want to do that you cannot do today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Your idea
+      description: How could the tool solve it? A rough sketch is fine.
+    validations:
+      required: true

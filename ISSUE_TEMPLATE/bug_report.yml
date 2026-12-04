@@ -1,0 +1,39 @@
+name: Bug report
+description: Something does not work as the docs say.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for the report. If the bug is a security problem, do not open a public issue. Open the Security tab of this repository and click **Report a vulnerability**.
+
+        Do not paste real secrets, keys or codes. Use test values.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The output of the tool's version command, or the commit you built from.
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: OS
+      placeholder: Windows 11, Arch Linux with Wayland
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Run ...
+        2. Then ...
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What you expected, and what happened
+    validations:
+      required: true
