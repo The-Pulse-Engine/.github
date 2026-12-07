@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://the-pulse-engine-website.bhargavaramkrishnapur.workers.dev/">
-    <img src="https://raw.githubusercontent.com/The-Pulse-Engine/.github/main/profile/assets/pulseengine-banner-1.png" alt="PulseEngine, an open-source developer community. Two ideas: make it run well on a laptop first, and be able to explain your code." width="100%">
+    <img src="https://raw.githubusercontent.com/The-Pulse-Engine/.github/main/profile/assets/pulseengine-banner-2.png" alt="PulseEngine, an open-source developer community. Two ideas: make it run well on a laptop first, and be able to explain your code." width="100%">
   </a>
 </p>
 
