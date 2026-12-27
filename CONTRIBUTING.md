@@ -5,7 +5,7 @@ Thank you for helping out. These rules apply to every PulseEngine project. A pro
 ## Claim an issue
 
 - Find an open issue on the commission board in the [PulseEngine Discord](https://discord.gg/VU8RUByEeG), or on the project's Issues tab.
-- Comment on the issue on GitHub to claim it, so that two people do not work on the same thing. A maintainer then assigns it to you.
+- Comment on the issue on GitHub to claim it, so that two people do not work on the same thing. A maintainer then assigns it to you. Wait for that before you open a pull request.
 - You can hold at most two issues at a time in a project. When a pull request for one of them is merged, you can claim another.
 - Use one GitHub account for your work in the organisation.
 
